@@ -1,0 +1,110 @@
+/* Main container */
+.postlist-container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 850px;
+  margin: 40px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Header: Posts title + New Post button */
+.postlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.postlist-header h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #0f4c5c;
+  border-bottom: 3px solid #0f4c5c;
+  padding-bottom: 4px;
+  margin: 0;
+}
+
+/* + New Post Button */
+.new-post-btn {
+  background-color: #0066ff;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.new-post-btn:hover {
+  background-color: #004ecc;
+}
+
+/* Posts grid */
+.post-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Each post card */
+.post-card {
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Post text */
+.post-card h3 {
+  margin: 0 0 8px;
+  font-weight: 600;
+  color: #222;
+}
+
+.post-card p {
+  margin: 0;
+  color: #555;
+}
+
+/* Buttons inside each card */
+.post-actions {
+  margin-top: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #f1c40f;
+  margin-right: 8px;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+}
+
+/* Text for loading or empty state */
+.loading-text,
+.empty-text {
+  text-align: center;
+  font-weight: 500;
+  color: #555;
+  margin-top: 20px;
+}
